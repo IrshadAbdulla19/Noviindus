@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:machinetest/core/theme.dart';
 import 'package:machinetest/presentation/screens/login/splash_screen.dart';
 
 void main() {
@@ -12,11 +13,10 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
-      theme: ThemeData(
-        colorScheme: .fromSeed(seedColor: Colors.deepPurple),
-      ),
-      home:  SplashScreen(),
+      title: 'Noviidues Machine test',
+      theme: AppTheme.darkTheme,
+      debugShowCheckedModeBanner: false,
+      home: SplashScreen(),
     );
   }
 }
